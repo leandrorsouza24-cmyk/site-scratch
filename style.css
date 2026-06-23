@@ -1,0 +1,218 @@
+/* --- Paleta de Cores e Estilo Geral --- */
+:root {
+    --scratch-blue: #4C97FF;
+    --scratch-blue-glow: rgba(76, 151, 255, 0.4);
+    --scratch-orange: #FFAB19;
+    --scratch-orange-dark: #FF9F00;
+    --scratch-orange-glow: rgba(255, 171, 25, 0.4);
+    
+    --bg-dark-future: #0b111e;
+    --panel-glass: rgba(255, 255, 255, 0.05);
+    --panel-border: rgba(255, 255, 255, 0.08);
+    --text-neon: #f0f4f8;
+    --text-muted: #8a99ad;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark-future);
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    background-size: 50px 50px;
+    color: var(--text-neon);
+}
+
+/* --- Barra de Navegação --- */
+header {
+    background: rgba(11, 17, 30, 0.8);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--panel-border);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--scratch-orange);
+    text-shadow: 0 0 10px var(--scratch-orange-glow);
+    margin-left: 4px;
+}
+
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { color: var(--text-neon); text-decoration: none; font-weight: 600; }
+.nav-links a:hover { color: var(--scratch-blue); }
+
+.search-bar {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--panel-border);
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    color: white;
+}
+
+/* --- Seção Hero --- */
+.hero {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: radial-gradient(circle at center, #141f36 0%, var(--bg-dark-future) 100%);
+    border-bottom: 1px solid var(--panel-border);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    background: linear-gradient(120deg, #fff 40%, var(--scratch-blue) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* --- Layout da Bandeja de Jogos --- */
+main {
+    max-width: 1240px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+.section-title {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid var(--scratch-orange);
+    padding-left: 1rem;
+}
+
+.live-badge {
+    font-size: 0.75rem;
+    background: rgba(255, 171, 25, 0.1);
+    color: var(--scratch-orange);
+    padding: 3px 10px;
+    border-radius: 4px;
+    border: 1px solid var(--scratch-orange);
+    font-weight: bold;
+}
+
+.tray-grid-custom {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+/* --- Cards Customizados --- */
+.project-card-custom {
+    background: var(--panel-glass);
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.project-card-custom:hover {
+    border-color: var(--scratch-orange);
+    box-shadow: 0 8px 24px var(--scratch-orange-glow);
+    transform: translateY(-4px);
+}
+
+.project-thumb {
+    width: 100%;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* --- LINKS DAS IMAGENS CORRIGIDOS PARA CORRER COM .PNG --- */
+.img-sonic { background-image: url('https://tavernf.github.io/scratchFetec/sonico.png'); }
+.img-zumbis { background-image: url('https://tavernf.github.io/scratchFetec/sumbis.png'); }
+.img-water { background-image: url('https://tavernf.github.io/scratchFetec/water.png'); }
+.img-mortal { background-image: url('https://tavernf.github.io/scratchFetec/mortal.png'); }
+.img-minecraft { background-image: url('https://tavernf.github.io/scratchFetec/minecraft.png'); }
+.img-tetris { background-image: url('https://tavernf.github.io/scratchFetec/Tetris.png'); }
+.img-dark { background-image: url('https://tavernf.github.io/scratchFetec/Dark.png'); }
+.img-getto { background-image: url('https://tavernf.github.io/scratchFetec/Getto.png'); }
+.img-minejump { background-image: url('https://tavernf.github.io/scratchFetec/Mine.png'); }
+.img-angry { background-image: url('https://tavernf.github.io/scratchFetec/Angry.png'); }
+.img-sponja { background-image: url('https://tavernf.github.io/scratchFetec/Sponja.png'); }
+.img-fogoagua { background-image: url('https://tavernf.github.io/scratchFetec/Fogoagua.png'); }
+.img-genio { background-image: url('https://tavernf.github.io/scratchFetec/Genio%20quiz.png'); }
+.img-batman { background-image: url('https://tavernf.github.io/scratchFetec/Batman.png'); }
+.img-pokemon { background-image: url('https://tavernf.github.io/scratchFetec/Pokemon.png'); }
+
+.project-info-custom {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    background: rgba(11, 17, 30, 0.8);
+}
+
+.project-info-custom h3 {
+    font-size: 0.95rem;
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Botão JOGAR */
+.btn-play {
+    display: block;
+    text-align: center;
+    background: var(--scratch-orange);
+    color: #000;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.9rem;
+    padding: 0.55rem;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.btn-play:hover {
+    background: var(--scratch-orange-dark);
+    box-shadow: 0 0 12px var(--scratch-orange);
+}
+
+/* --- Rodapé --- */
+footer {
+    border-top: 1px solid var(--panel-border);
+    padding: 3rem 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 6rem;
+    background: #060a12;
+}
+
+/* --- Ajustes Responsivos --- */
+@media (max-width: 1024px) {
+    .tray-grid-custom { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 1rem; }
+    .tray-grid-custom { grid-template-columns: 1fr; }
+}
